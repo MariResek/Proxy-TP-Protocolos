@@ -1,0 +1,11 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Código y scripts siempre con LF, también en Windows (se compila desde WSL
+# sobre esta misma carpeta y CRLF rompe gcc, bash y git am).
+*.c      text eol=lf
+*.h      text eol=lf
+Makefile text eol=lf
+*.mk     text eol=lf
+*.sh     text eol=lf
+*.patch  text eol=lf

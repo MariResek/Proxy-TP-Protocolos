@@ -1,0 +1,8 @@
+# generado por make
+bin/
+*.o
+*.d
+*.a
+
+# core dumps de valgrind
+vgcore.*
